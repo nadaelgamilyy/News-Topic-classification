@@ -1,0 +1,12 @@
+{
+  "model": "RoBERTa-base",
+  "accuracy": 0.9499607843137254,
+  "precision": 0.9499666711459904,
+  "recall": 0.9499552904188406,
+  "macro_f1": 0.9499565408689667,
+  "train_time_s": 1630,
+  "inference_ms_per_sample": 204.3900565920003,
+  "size_mb": 502.184299,
+  "params_m": 124.648708,
+  "device": "cpu"
+}
