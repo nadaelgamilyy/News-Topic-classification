@@ -1,0 +1,7 @@
+model,params_millions,size_mb,train_time_s,inference_ms_per_sample,test_accuracy,test_macro_f1,status
+TF-IDF + Logistic Regression,,,37,3.61,0.9204,0.9202,verified
+DistilBERT,66.0,268.6,828,84.03,0.9447,0.9447,verified
+RoBERTa-base,124.6,502.2,1632,204.39,0.9500,0.9500,verified
+BERT-base,109.5,438.7,1702,174.84,0.9476,0.9476,verified
+ALBERT,11.7,49.0,2268,172.18,0.9427,0.9427,verified
+ELECTRA-small,13.6,54.9,520,23.07,0.9413,0.9414,verified
