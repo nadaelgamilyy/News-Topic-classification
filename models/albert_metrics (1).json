@@ -1,0 +1,21 @@
+{
+  "model": "ALBERT",
+  "accuracy": 0.9443921568627451,
+  "precision": 0.94450355581941,
+  "recall": 0.9443873144093575,
+  "macro_f1": 0.944400130525898,
+  "train_time_s": 2270.3167,
+  "inference_ms_per_sample": 177.4134388299999,
+  "size_mb": 49.030953,
+  "params_m": 11.68666,
+  "device": "cpu",
+  "base_model": "albert-base-v2",
+  "best_lr": 2e-05,
+  "epochs": 3,
+  "batch_size": 32,
+  "max_len": 128,
+  "seed": 42,
+  "val_macro_f1": 0.9434996411633959,
+  "train_device": "Tesla T4",
+  "model_download_link": "https://drive.google.com/drive/folders/1slo-25Jr289orOtZn6Mv7FelVCy1LibE?usp=drive_link"
+}
