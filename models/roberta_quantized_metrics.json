@@ -1,0 +1,29 @@
+{
+  "model": "RoBERTa-base (dynamic int8 quantization)",
+  "method": "torch.ao.quantization.quantize_dynamic, nn.Linear, qint8",
+  "fp32_full_test": {
+    "accuracy": 0.9499607843137254,
+    "precision": 0.9499666711459904,
+    "recall": 0.9499552904188406,
+    "macro_f1": 0.9499565408689667,
+    "size_mb": 498.676137,
+    "inference_ms": 266.538320742
+  },
+  "fp32_subset": {
+    "accuracy": 0.9483333333333334,
+    "precision": 0.9479668739456716,
+    "recall": 0.9480628733338083,
+    "macro_f1": 0.947978025583918
+  },
+  "int8_subset": {
+    "accuracy": 0.9483333333333334,
+    "precision": 0.9478434947393453,
+    "recall": 0.9479891654445953,
+    "macro_f1": 0.9479099211580462,
+    "size_mb": 242.152465,
+    "inference_ms": 152.95058279099976
+  },
+  "subset_size": 3000,
+  "prediction_agreement": 0.9873333333333333,
+  "device": "cpu"
+}

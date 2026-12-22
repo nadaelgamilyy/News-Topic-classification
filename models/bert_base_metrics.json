@@ -1,0 +1,12 @@
+{
+  "model": "BERT-base",
+  "accuracy": 0.9476078431372549,
+  "precision": 0.9477093146467376,
+  "recall": 0.9476034072238513,
+  "macro_f1": 0.9476321230593184,
+  "train_time_s": 1702.4885,
+  "inference_ms_per_sample": 174.83571160999963,
+  "size_mb": 438.682892,
+  "params_m": 109.485316,
+  "device": "cpu"
+}
