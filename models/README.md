@@ -6,13 +6,13 @@ Each model folder on Drive holds the weights (`model.safetensors`), the configur
 
 ## Download Links
 
-| Model | Size | Drive folder | Put the files in | Test macro-F1 |
-| --- | --- | --- | --- | --- |
-| DistilBERT | 268.6 MB | _link to add_ | `models/distilbert/` | 0.9447 |
-| BERT-base | 438.7 MB | _link to add_ | `models/bert_base/` | 0.9476 |
-| RoBERTa-base | 502.2 MB | _link to add_ | `models/roberta_base/` | 0.9500 |
-| ALBERT | 49.0 MB | [Drive folder](https://drive.google.com/drive/folders/1slo-25Jr289orOtZn6Mv7FelVCy1LibE?usp=drive_link) | `models/albert/` | 0.9444 |
-| ELECTRA-small | 54.9 MB | `config.json` and the tokenizer files are in `models/electra_small/`; the weights are [`model.safetensors` on Drive](https://drive.google.com/file/d/1oQjqUNwK-dtIYg9ZaL-M0CMxNTKNPln2/view?usp=sharing) | `models/electra_small/` | 0.9414 |
+| Model | Size | Put the files in | Test macro-F1 |
+| --- | --- | --- | --- |
+| DistilBERT | 268.6 MB |`models/distilbert/` | 0.9447 |
+| BERT-base | 438.7 MB |`models/bert_base/` | 0.9476 |
+| RoBERTa-base | 502.2 MB |`models/roberta_base/` | 0.9500 |
+| ALBERT | 49.0 MB |`models/albert/` | 0.9444 |
+| ELECTRA-small | 54.9 MB |`models/electra_small/` | 0.9414 |
 
 All links must be set to "Anyone with the link can view".
 
