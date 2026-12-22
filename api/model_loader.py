@@ -6,7 +6,12 @@ torch and transformers are imported lazily so the service starts, and /health an
 import os
 from functools import lru_cache
 
-MODEL_DIR = os.environ.get("MODEL_DIR", "roberta_agnews_final")
+MODEL_DIR = os.environ.get(
+    "MODEL_DIR",
+    os.path.abspath(
+        os.path.join(os.path.dirname(__file__), "..", "models", "roberta_base")
+    )
+)
 MAX_LEN = 128
 LABELS = ["World", "Sports", "Business", "Sci/Tech"]
 MODEL_NAME = "RoBERTa-base"
