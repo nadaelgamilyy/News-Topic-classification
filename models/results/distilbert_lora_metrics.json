@@ -1,0 +1,36 @@
+{
+  "model": "DistilBERT + LoRA",
+  "accuracy": 0.9434509803921569,
+  "precision": 0.9436107053420831,
+  "recall": 0.9434461133714599,
+  "macro_f1": 0.9434599681534992,
+  "train_time_s": 637.5843,
+  "inference_ms_per_sample": 87.0881393709999,
+  "inference_ms_merged": 84.60304869400011,
+  "size_mb": 2.974695,
+  "params_trainable_m": 0.741124,
+  "params_total_m": 67.697672,
+  "lora_r": 8,
+  "learning_rate": 0.001,
+  "epochs": 3,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "tuning": [
+    {
+      "lr": 0.0001,
+      "val_accuracy": 0.8945098039215686,
+      "val_macro_f1": 0.8944158772963227
+    },
+    {
+      "lr": 0.0003,
+      "val_accuracy": 0.9013333333333333,
+      "val_macro_f1": 0.9013027706619658
+    },
+    {
+      "lr": 0.001,
+      "val_accuracy": 0.9127058823529411,
+      "val_macro_f1": 0.9127347102663008
+    }
+  ]
+}
